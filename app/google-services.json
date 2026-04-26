@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "87165689146",
+    "project_id": "lifeshare-864ed",
+    "storage_bucket": "lifeshare-864ed.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:87165689146:android:e137122dc0693c18c18403",
+        "android_client_info": {
+          "package_name": "com.example.lifeshare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALcy68clSJg7CorNKJXfcIZKh5rBX6fZw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

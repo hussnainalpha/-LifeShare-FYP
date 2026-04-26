@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">LifeShare</string>
+    <string name="default_web_client_id">87165689146-lch77lr5nhibi8hujh53m6jugt16o0tt.apps.googleusercontent.com</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="organ">Organ</string>
+    <string name="blood">Blood</string>
+    <string name="medicines">Medicines</string>
+    <string name="equipments">Equipments</string>
+    <string name="what_do_you_want_to_request_for">What do you want to request for ?</string>
+    <string name="google">Google</string>
+    <string name="email">Email</string>
+    <string name="_1_eligibility_and_verification_users_must_be_of_legal_age_to_use_the_application_identity_verification_may_be_required_for_certain_activities_e_g_organ_donation_2_accuracy_of_information_users_are_responsible_for_providing_accurate_and_truthful_information_about_themselves_and_their_donations_false_information_may_result_in_the_suspension_or_termination_of_the_user_s_account_3_privacy_and_confidentiality_respect_the_privacy_of_other_users_do_not_disclose_personal_information_without_explicit_consent_medical_information_should_be_handled_with_the_utmost_confidentiality_4_prohibited_content_do_not_post_content_that_is_illegal_offensive_or_violates_any_laws_content_promoting_discrimination_violence_or_harm_is_strictly_prohibited_5_medical_compliance_all_medical_donations_must_comply_with_local_laws_and_regulations_organ_donation_must_follow_legal_and_ethical_standards_including_appropriate_medical_evaluations_6_consent_for_organ_donation_organ_donation_requires_the_informed_consent_of_both_the_donor_and_the_recipient_if_applicable_legal_processes_for_organ_donation_including_required_documentation_must_be_followed_7_medication_donations_only_unexpired_and_unopened_medications_should_be_offered_for_donation_medications_must_be_legal_properly_labeled_and_stored_in_accordance_with_guidelines_8_communication_guidelines_use_respectful_and_considerate_language_in_all_communications_do_not_engage_in_harassing_abusive_or_threatening_behavior_9_donation_logistics_clearly_communicate_the_logistics_of_donations_including_pick_up_or_drop_off_arrangements_both_parties_should_agree_on_terms_and_conditions_before_finalizing_any_transaction_10_reporting_system_abuse_users_are_encouraged_to_report_any_suspicious_or_abusive_behavior_the_application_will_investigate_and_take_appropriate_action_based_on_reported_incidents_11_legal_compliance_users_must_comply_with_all_applicable_laws_and_regulations_related_to_donation_activities_12_account_security_users_are_responsible_for_maintaining_the_security_of_their_accounts_do_not_share_account_credentials_or_engage_in_unauthorized_access_13_disclaimer_the_application_is_not_responsible_for_the_outcome_of_donations_transactions_or_any_related_activities_users_engage_in_activities_at_their_own_risk_14_termination_of_account_the_application_reserves_the_right_to_suspend_or_terminate_accounts_for_violation_of_rules_and_regulations">1. Eligibility and Verification: Users must be of legal age to use the application. Identity verification may be required for certain activities (e.g., organ donation). 2. Accuracy of Information: Users are responsible for providing accurate and truthful information about themselves and their donations. False information may result in the suspension or termination of the user\'s account. 3. Privacy and Confidentiality: Respect the privacy of other users. Do not disclose personal information without explicit consent. Medical information should be handled with the utmost confidentiality. 4. Prohibited Content: Do not post content that is illegal, offensive, or violates any laws. Content promoting discrimination, violence, or harm is strictly prohibited. 5. Medical Compliance: All medical donations must comply with local laws and regulations. Organ donation must follow legal and ethical standards, including appropriate medical evaluations. 6. Consent for Organ Donation: Organ donation requires the informed consent of both the donor and the recipient (if applicable). Legal processes for organ donation, including required documentation, must be followed. 7. Medication Donations: Only unexpired and unopened medications should be offered for donation. Medications must be legal, properly labeled, and stored in accordance with guidelines. 8. Communication Guidelines: Use respectful and considerate language in all communications. Do not engage in harassing, abusive, or threatening behavior. 9. Donation Logistics: Clearly communicate the logistics of donations, including pick-up or drop-off arrangements. Both parties should agree on terms and conditions before finalizing any transaction. 10. Reporting System Abuse: Users are encouraged to report any suspicious or abusive behavior. The application will investigate and take appropriate action based on reported incidents. 11. Legal Compliance: Users must comply with all applicable laws and regulations related to donation activities. 12. Account Security: Users are responsible for maintaining the security of their accounts. Do not share account credentials or engage in unauthorized access. 13. Disclaimer: The application is not responsible for the outcome of donations, transactions, or any related activities. Users engage in activities at their own risk. 14. Termination of Account: The application reserves the right to suspend or terminate accounts for violation of rules and regulations.</string>
+    <string name="frequently_asked_questions">Frequently Asked Questions</string>
+    <string name="empowerment_comes_in_many_forms_and_sometimes_it_s_as_simple_as_providing_the_gift_of_mobility_wheelchair_donations_not_only_change_lives_but_also_roll_out_a_path_to_independence_and_inclusivity">Empowerment comes in many forms, and sometimes it\'s as simple as providing the gift of mobility. Wheelchair donations not only change lives but also roll out a path to independence and inclusivity</string>
+
+    <string-array name="select_donation_type">Select Donation Type>
+        <item>Organ Donation</item>
+        <item>Blood Donation</item>
+        <item>Medical Equipments Donation</item>
+        <item>Medicine Donation</item>
+
+    </string-array>
+
+
+    <string-array name="select_Request_type">Select Request Type>
+        <item>Organ Request </item>
+        <item>Blood Request</item>
+        <item>Medical Equipments Request</item>
+        <item>Medicine Request</item>
+    </string-array>
+
+
+    <string name="total_donations_text">%d</string>
+    <string name="total_requests_text">%d</string>
+    <string name="transfusiondetails">There are very specific ways in which blood types must be matched for a safe <transfusion class="">   </transfusion> The right blood transfusion can mean the difference between life and <death class=""></death>Use the interactive graphic below to learn more about matching blood types for transfusions. Also, Rh-negative blood is given to Rh-negative patients, and Rh-positive or Rh-negative blood may be given to Rh-positive patients. The rules for plasma are the reverse.</string>
+    <string name="whatWillHappen">You’ll go into a donor room where you’ll lie down on a cot.A phlebotomist (an employee who draws blood) will clean your arm and insert a new, sterile needle into your vein. This takes just a few seconds, and it can feel like a quick pinch. You’ll donate about 1 pint (one unit) of blood. The process should take less than 10 minutes. But if you’re donating platelets, red cells, or plasma by apheresis, the process can take much longer: up to 2 hours. When you’re done, you’ll raise your donation arm and put a little bit of pressure on it, which helps your blood clot. Then they’ll put an adhesive strip on your arm.</string>
+
+
+    <string-array name="select_Medical_equipments">Select Medical Equipments>
+        <item>Wheel Chair </item>
+        <item>Holding Sticks</item>
+        <item>Thermometer</item>
+        <item>Guaze</item>
+        <item>Oxygen Equipments</item>
+        <item>Scissor</item>
+        <item>Syringe</item>
+        <item>Bandages</item>
+        <item>First AID Kit</item>
+
+    </string-array>
+
+
+    <string-array name="select_Location">Select Your City>
+        <item>Lahore</item>
+        <item>Islamabad</item>
+        <item>Karachi</item>
+        <item>Gujranwala</item>
+        <item>Sargodha</item>
+        <item>Rawalpindi</item>
+        <item>Pishawar</item>
+        <item>Shekhupura</item>
+        <item>Mardan</item>
+        <item>Quetta</item>
+    </string-array>
+
+
+    <string-array name="DONOR_OR_SEEKER">Select DON or SEEK>
+
+        <item>Donor</item>
+        <item>Seeker</item>
+
+    </string-array>
+
+
+    <string-array name="select_Gender">Select Gender>
+        <item>Male</item>
+        <item>Female</item>
+        <item>Other</item>
+
+    </string-array>
+
+</resources>
+

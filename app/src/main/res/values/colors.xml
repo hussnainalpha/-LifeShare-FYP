@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="red">#D81525</color>
+    <color name="gray">#E5E4E2</color>
+    <color name="primary">#9ed8ef</color>
+    <color name="primarybg">#b4e1f3</color>
+    <color name="primarytwo">#e0f3fa</color>
+    <color name="green">#00ff00</color>
+    <color name="red3">#FF0000</color>
+    <color name="yellow">#ffff00</color>
+    <color name="clicked">#808080</color>
+
+
+    </resources>
